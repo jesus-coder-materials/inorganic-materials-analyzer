@@ -17,6 +17,8 @@ A Python GUI application for analyzing crystallographic and optoelectronic prop
 
 **Installation**
 
+**Windows and Linux executables:** [Releases page](https://github.com/jesus-coder-materials/inorganic-materials-analyzer/releases)
+
 1.	Download the latest release
 2.	You must make the binary executable by running **chmod +x IMACH.bin** before executing it in Linux
 3.	Extract and run the .exe or .bin file
