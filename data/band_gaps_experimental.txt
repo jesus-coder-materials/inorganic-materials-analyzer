@@ -134,7 +134,6 @@ experimental_gaps = {
             "As2CdSn": ['0.26 eV (Joshi)', '0.26 eV (Grundmann)'],
             "As2GeZn": ['1.150 eV (Joshi)', '1.15 eV (Grundmann)'],
             "As2SnZn": ['0.73 eV (Joshi)', '0.73 eV (Grundmann)'],
-            "B3H3O3": ['5.100 eV (Bube)'],
             "BH3O3": ['5.100 eV (Bube)'],
             "BiLiMg": ['0.400 eV (Bube)'],
             "CO3Pb": ['4.400 eV (Bube)'],
